@@ -10,4 +10,3 @@ pillow
 pandas
 pytest
 langgraph
-fitz
