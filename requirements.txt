@@ -1,0 +1,13 @@
+openai
+langgraph
+langchain-openai
+pydantic
+python-dotenv
+streamlit[pdf]
+pymupdf
+pytesseract
+pillow
+pandas
+pytest
+langgraph
+fitz
