@@ -1,0 +1,25 @@
+# Python environments and generated files
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local databases and uploaded invoice documents
+data/*.db
+data/*.db-*
+storage/invoices/
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
